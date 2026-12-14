@@ -1,1 +1,3 @@
 This is a text file no.1
+
+Now there are some new additions to this text file
